@@ -3,11 +3,6 @@ Welcome to the MyFirstApp wiki!
 <html lang="it">
     <head>
         <meta charset="utf-8">
-        <title>Conqord Oil - Aggiornamento della nostra Informativa sulla privacy</title>
-        <style>
-            h3, p {font-family:'Open Sans', arial}
-			body {background:#eee}
-        </style>
     </head>
     <body>
         <div style="margin:0 16%; padding: 16px 46px; position:relative; background:#fff; box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);">
