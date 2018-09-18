@@ -1,4 +1,3 @@
-Welcome to the MyFirstApp wiki!
 <!DOCTYPE html>
 <html lang="it">
     <head>
