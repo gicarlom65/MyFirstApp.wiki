@@ -25,7 +25,6 @@ Welcome to the MyFirstApp wiki!
                 <p style="">Direzione Vendite & Marketing</p>
             </div>
 
-        </div>
-    </body>
+   </body>
 </html>
 
